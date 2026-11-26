@@ -1,0 +1,44 @@
+{
+  "displayedLimit": "400",
+  "customLimit": "400",
+  "limitPreset": "自定义",
+  "skillOverrides": {
+    "bronya-3": "E",
+    "robin-1": "EQ",
+    "bronya-1": "AQ",
+    "bronya-2": "E"
+  },
+  "skillTargets": {
+    "bronya-3": "dps",
+    "robin-1": "bronya",
+    "bronya-2": "dps"
+  },
+  "characters": [
+    {
+      "id": "robin",
+      "speed": "200",
+      "kind": "角色",
+      "name": "sp知更鸟"
+    },
+    {
+      "id": "bronya",
+      "speed": "100",
+      "kind": "角色",
+      "name": "布洛妮娅",
+      "lc_id": 21018
+    },
+    {
+      "id": "huo",
+      "speed": "132",
+      "kind": "角色",
+      "name": "藿藿",
+      "eidolon": 1
+    },
+    {
+      "id": "dps",
+      "speed": "150",
+      "kind": "角色",
+      "name": "大黑塔"
+    }
+  ]
+}

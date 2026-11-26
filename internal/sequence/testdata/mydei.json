@@ -1,0 +1,28 @@
+{
+  "characters": [
+    {
+      "id": "mydei",
+      "speed": "100",
+      "name": "万敌",
+      "kind": "角色"
+    },
+    {
+      "id": "ally",
+      "speed": "140",
+      "name": "大黑塔",
+      "kind": "角色"
+    }
+  ],
+  "customLimit": "400",
+  "displayedLimit": "400",
+  "limitPreset": "自定义",
+  "mydeiVendettaToggles": {
+    "ally-1": true,
+    "ally-3": false
+  },
+  "mydeiGodslayerToggles": {
+    "ally-3": true,
+    "mydei-1": true,
+    "ally-1": true
+  }
+}

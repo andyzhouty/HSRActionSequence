@@ -1,0 +1,13 @@
+{
+  "limitPreset": "自定义",
+  "customLimit": "400",
+  "displayedLimit": "400",
+  "characters": [
+    { "id": "blade", "kind": "角色", "name": "千冶·刃", "speed": "150", "eidolon": 2 },
+    { "id": "yao", "kind": "角色", "name": "爻光", "speed": "125" },
+    { "id": "enemy", "kind": "敌人", "name": "敌人", "speed": "190" }
+  ],
+  "skillOverrides": { "blade-1": "AQ", "blade-5": "AQ" },
+  "spBladeExtraTurnToggles": { "enemy-5": false },
+  "resourceValues": { "@aha-1": { "sp刃叠层": "6" }, "enemy-5": { "sp刃叠层": "7" } }
+}

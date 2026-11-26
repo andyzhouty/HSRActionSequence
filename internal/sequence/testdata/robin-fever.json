@@ -1,0 +1,45 @@
+{
+  "displayedLimit": "400",
+  "customLimit": "400",
+  "spRobinFeverToggles": {
+    "enemy-15": false,
+    "enemy-12": false,
+    "enemy-1": true,
+    "robin-2": true
+  },
+  "skillOverrides": {
+    "sunday-4": "E",
+    "robin-1": "E",
+    "white-1": "AQ"
+  },
+  "skillTargets": {
+    "sunday-4": "robin"
+  },
+  "limitPreset": "自定义",
+  "characters": [
+    {
+      "id": "robin",
+      "speed": "100",
+      "kind": "角色",
+      "name": "sp知更鸟"
+    },
+    {
+      "id": "sunday",
+      "speed": "126",
+      "kind": "角色",
+      "name": "星期日"
+    },
+    {
+      "id": "white",
+      "speed": "300",
+      "kind": "角色",
+      "name": "白厄"
+    },
+    {
+      "id": "enemy",
+      "speed": "400",
+      "kind": "敌人",
+      "name": "敌人"
+    }
+  ]
+}

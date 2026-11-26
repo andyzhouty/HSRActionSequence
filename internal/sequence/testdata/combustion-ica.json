@@ -1,0 +1,13 @@
+{
+  "limitPreset": "自定义",
+  "customLimit": "340",
+  "displayedLimit": "340",
+  "characters": [
+    { "id": "firefly", "kind": "角色", "name": "流萤", "speed": "100", "eidolon": 2 },
+    { "id": "hyacine", "kind": "角色", "name": "风堇", "speed": "150" },
+    { "id": "enemy", "kind": "敌人", "name": "测试敌人", "speed": "125" }
+  ],
+  "skillOverrides": { "firefly-1": "AQ", "firefly-2": "E", "firefly-2-break-extra-1": "E", "hyacine-1": "EQ", "hyacine-2": "E" },
+  "fireflyBreakCounters": { "firefly-2": true, "firefly-2-break-extra-1": true },
+  "icaKillToggles": { "enemy-2": true }
+}

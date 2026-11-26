@@ -1,0 +1,40 @@
+{
+  "avatars": {
+    "1217": {"level":80,"promotion":6,"enhanced_id":1,"techniques":[1],"data":{"rank":1,"skills":{"11217001":6,"11217002":10,"11217003":10,"11217004":10,"11217007":1,"11217101":1,"11217102":1,"11217103":1,"11217201":1,"11217202":1,"11217203":1,"11217204":1,"11217205":1,"11217206":1,"11217207":1,"11217208":1,"11217209":1,"11217210":1}}},
+    "1514": {"level":80,"promotion":6,"enhanced_id":0,"techniques":[1],"data":{"rank":0,"skills":{"1514001":6,"1514002":10,"1514003":10,"1514004":10,"1514007":1,"1514101":1,"1514102":1,"1514103":1,"1514201":1,"1514202":1,"1514203":1,"1514204":1,"1514205":1,"1514206":1,"1514207":1,"1514208":1,"1514209":1,"1514210":1}}},
+    "1515": {"level":80,"promotion":6,"enhanced_id":0,"techniques":[1],"data":{"rank":0,"skills":{"1515001":6,"1515002":10,"1515003":10,"1515004":10,"1515007":1,"1515101":1,"1515102":1,"1515103":1,"1515201":1,"1515202":1,"1515203":1,"1515204":1,"1515205":1,"1515206":1,"1515207":1,"1515208":1,"1515209":1,"1515210":1}}},
+    "8007": {"level":80,"promotion":6,"enhanced_id":0,"techniques":[1],"data":{"rank":6,"skills":{"8007001":6,"8007002":10,"8007003":10,"8007004":10,"8007007":1,"8007101":1,"8007102":1,"8007103":1,"8007201":1,"8007202":1,"8007203":1,"8007204":1,"8007205":1,"8007206":1,"8007207":1,"8007208":1,"8007209":1,"8007210":1,"8007301":1,"8007302":1,"8007501":1}}}
+  },
+  "lightcones": [
+    {"equip_avatar":1514,"item_id":24000,"rank":5,"level":80,"promotion":6},
+    {"equip_avatar":1515,"item_id":21018,"rank":5,"level":80,"promotion":6},
+    {"equip_avatar":1217,"item_id":21007,"rank":5,"level":80,"promotion":6},
+    {"equip_avatar":8007,"item_id":24005,"rank":5,"level":80,"promotion":6}
+  ],
+  "relics": [
+    {"equip_avatar":1514,"relic_id":61341,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":9,"count":3,"step":3},{"sub_affix_id":8,"count":3,"step":3},{"sub_affix_id":5,"count":1,"step":1},{"sub_affix_id":3,"count":2,"step":2}]},
+    {"equip_avatar":1514,"relic_id":61342,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":9,"count":3,"step":3},{"sub_affix_id":8,"count":3,"step":3},{"sub_affix_id":5,"count":1,"step":1},{"sub_affix_id":3,"count":2,"step":2}]},
+    {"equip_avatar":1514,"relic_id":61343,"level":15,"main_affix_id":4,"sub_affixes":[{"sub_affix_id":9,"count":3,"step":3},{"sub_affix_id":5,"count":1,"step":1},{"sub_affix_id":3,"count":4,"step":4},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1514,"relic_id":61344,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":9,"count":3,"step":3},{"sub_affix_id":8,"count":3,"step":3},{"sub_affix_id":3,"count":2,"step":2},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1514,"relic_id":63185,"level":15,"main_affix_id":6,"sub_affixes":[{"sub_affix_id":9,"count":3,"step":3},{"sub_affix_id":8,"count":4,"step":4},{"sub_affix_id":5,"count":1,"step":1},{"sub_affix_id":3,"count":1,"step":1}]},
+    {"equip_avatar":1514,"relic_id":63186,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":9,"count":4,"step":4},{"sub_affix_id":8,"count":3,"step":3},{"sub_affix_id":5,"count":1,"step":1},{"sub_affix_id":3,"count":1,"step":1}]},
+    {"equip_avatar":1515,"relic_id":61341,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":5,"count":3,"step":3},{"sub_affix_id":8,"count":1,"step":1},{"sub_affix_id":3,"count":2,"step":2}]},
+    {"equip_avatar":1515,"relic_id":61342,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":5,"count":3,"step":3},{"sub_affix_id":8,"count":1,"step":1},{"sub_affix_id":3,"count":2,"step":2}]},
+    {"equip_avatar":1515,"relic_id":61343,"level":15,"main_affix_id":4,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":5,"count":3,"step":3},{"sub_affix_id":3,"count":2,"step":2},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1515,"relic_id":61344,"level":15,"main_affix_id":4,"sub_affixes":[{"sub_affix_id":5,"count":3,"step":3},{"sub_affix_id":8,"count":1,"step":1},{"sub_affix_id":3,"count":4,"step":4},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1515,"relic_id":63175,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":4,"step":4},{"sub_affix_id":6,"count":1,"step":1},{"sub_affix_id":10,"count":1,"step":1}]},
+    {"equip_avatar":1515,"relic_id":63176,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":7,"count":4,"step":4},{"sub_affix_id":5,"count":3,"step":3},{"sub_affix_id":8,"count":1,"step":1},{"sub_affix_id":3,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":61251,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":4,"count":4,"step":4},{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":61252,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":4,"count":4,"step":4},{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":61253,"level":15,"main_affix_id":6,"sub_affixes":[{"sub_affix_id":4,"count":4,"step":4},{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":61254,"level":15,"main_affix_id":4,"sub_affixes":[{"sub_affix_id":4,"count":4,"step":4},{"sub_affix_id":3,"count":3,"step":3},{"sub_affix_id":6,"count":1,"step":1},{"sub_affix_id":10,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":63175,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":4,"step":4},{"sub_affix_id":6,"count":1,"step":1},{"sub_affix_id":10,"count":1,"step":1}]},
+    {"equip_avatar":1217,"relic_id":63176,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":4,"count":5,"step":5},{"sub_affix_id":7,"count":2,"step":2},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":61271,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":9,"count":4,"step":4},{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":61272,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":9,"count":4,"step":4},{"sub_affix_id":7,"count":2,"step":2},{"sub_affix_id":3,"count":2,"step":2},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":61273,"level":15,"main_affix_id":5,"sub_affixes":[{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":4,"step":4},{"sub_affix_id":6,"count":1,"step":1},{"sub_affix_id":10,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":61274,"level":15,"main_affix_id":4,"sub_affixes":[{"sub_affix_id":9,"count":5,"step":5},{"sub_affix_id":3,"count":2,"step":2},{"sub_affix_id":6,"count":1,"step":1},{"sub_affix_id":10,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":63175,"level":15,"main_affix_id":1,"sub_affixes":[{"sub_affix_id":9,"count":4,"step":4},{"sub_affix_id":7,"count":3,"step":3},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]},
+    {"equip_avatar":8007,"relic_id":63176,"level":15,"main_affix_id":2,"sub_affixes":[{"sub_affix_id":9,"count":5,"step":5},{"sub_affix_id":7,"count":2,"step":2},{"sub_affix_id":3,"count":1,"step":1},{"sub_affix_id":6,"count":1,"step":1}]}
+  ]
+}

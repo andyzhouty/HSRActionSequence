@@ -1,0 +1,43 @@
+{
+  "characters": [
+    {
+      "id": "aven",
+      "speed": "165",
+      "eidolon": 6,
+      "name": "水砂",
+      "kind": "角色"
+    },
+    {
+      "id": "wolf",
+      "speed": "155",
+      "eidolon": 2,
+      "name": "银狼LV.999",
+      "kind": "角色"
+    },
+    {
+      "id": "ally",
+      "speed": "160",
+      "name": "卡芙卡",
+      "kind": "角色"
+    }
+  ],
+  "customLimit": "400",
+  "resourceValues": {
+    "aven-3": {
+      "热意": "50"
+    },
+    "@aha-1": {
+      "热意": "15"
+    },
+    "ally-1": {
+      "热意": "28"
+    }
+  },
+  "skillOverrides": {
+    "aven-1": "EQ",
+    "wolf-1": "AQ",
+    "aven-2": "E"
+  },
+  "displayedLimit": "400",
+  "limitPreset": "自定义"
+}

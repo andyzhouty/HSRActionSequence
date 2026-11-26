@@ -1,0 +1,37 @@
+{
+  "characters": [
+    {
+      "name": "阿格莱雅",
+      "techniqueOn": true,
+      "eidolon": 4,
+      "kind": "角色",
+      "id": "agl",
+      "speed": "150"
+    },
+    {
+      "id": "huo",
+      "speed": "132",
+      "eidolon": 1,
+      "name": "藿藿",
+      "kind": "角色"
+    },
+    {
+      "id": "sun",
+      "speed": "135",
+      "name": "星期日",
+      "kind": "角色"
+    }
+  ],
+  "defaultSkillTargets": {
+    "sun": "agl"
+  },
+  "customLimit": "400",
+  "skillOverrides": {
+    "agl-4": "AQ",
+    "agl-2": "AQ",
+    "agl-1": "E",
+    "sun-1": "E"
+  },
+  "displayedLimit": "400",
+  "limitPreset": "自定义"
+}

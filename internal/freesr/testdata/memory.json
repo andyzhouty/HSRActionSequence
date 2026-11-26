@@ -1,0 +1,47 @@
+{
+  "avatars": {
+    "8008": {
+      "avatar_id": 8008,
+      "level": 80,
+      "promotion": 6,
+      "sp_max": 160,
+      "sp_value": 80,
+      "techniques": [800901],
+      "data": {
+        "rank": 1,
+        "skills": {
+          "8008001": 6,
+          "8008002": 10,
+          "8008003": 10,
+          "8008004": 10,
+          "8008101": 1,
+          "8008102": 1,
+          "8008103": 1,
+          "8008201": 1,
+          "8008202": 1,
+          "8008203": 1,
+          "8008204": 1,
+          "8008205": 1,
+          "8008206": 1,
+          "8008207": 1,
+          "8008208": 1,
+          "8008209": 1,
+          "8008210": 1,
+          "8008301": 1,
+          "8008302": 1
+        }
+      }
+    }
+  },
+  "lightcones": [
+    {"equip_avatar": 8008, "item_id": 23052, "rank": 1, "level": 80, "promotion": 6}
+  ],
+  "relics": [
+    {"equip_avatar": 8008, "relic_id": 61101, "set_id": 110, "level": 15, "main_affix_id": 1, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]},
+    {"equip_avatar": 8008, "relic_id": 61102, "set_id": 110, "level": 15, "main_affix_id": 1, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]},
+    {"equip_avatar": 8008, "relic_id": 61103, "set_id": 110, "level": 15, "main_affix_id": 5, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]},
+    {"equip_avatar": 8008, "relic_id": 61104, "set_id": 110, "level": 15, "main_affix_id": 4, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]},
+    {"equip_avatar": 8008, "relic_id": 63085, "set_id": 308, "level": 15, "main_affix_id": 3, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]},
+    {"equip_avatar": 8008, "relic_id": 63086, "set_id": 308, "level": 15, "main_affix_id": 2, "sub_affixes": [{"sub_affix_id": 3,"count": 2,"step": 2}]}
+  ]
+}

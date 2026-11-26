@@ -1,0 +1,22 @@
+{
+  "team": "ellen-astra-core",
+  "config": {
+    "enemyCount": 5,
+    "ellen": { "atk": 2000, "critRate": 0.75, "critDamage": 1, "damageBonus": 0.1 },
+    "astra": { "atk": 1800, "critRate": 0.5, "critDamage": 1, "damageBonus": 0 },
+    "initialBiteForce": 6,
+    "initialSyncopation": 8
+  },
+  "actions": [
+    { "kind": "ellenBasic", "av": 55 },
+    { "kind": "ellenSkill", "av": 60 },
+    { "kind": "astraBasic", "av": 63 },
+    { "kind": "ellenUltimate", "av": 63 },
+    { "kind": "astraUltimate", "av": 63 },
+    { "kind": "ellenEnhanced", "av": 80 },
+    { "kind": "sharkboo", "av": 100 },
+    { "kind": "astraSkill", "av": 105 },
+    { "kind": "astraEncore", "av": 120 },
+    { "kind": "astraDuet" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "limitPreset": "自定义",
+  "customLimit": "250",
+  "displayedLimit": "250",
+  "characters": [
+    { "id": "memory", "kind": "角色", "name": "开拓者·记忆（男）", "speed": "100", "techniqueOn": true },
+    { "id": "ally", "kind": "角色", "name": "队友", "speed": "80" },
+    { "id": "enemy", "kind": "敌人", "name": "测试敌人", "speed": "125" }
+  ],
+  "overrides": { "ally-1": "" },
+  "skillOverrides": { "memory-1": "E", "memory-2": "AQ" },
+  "memeSelections": { "memory-1-meme": "ally" },
+  "memeKillToggles": { "enemy-1": true }
+}

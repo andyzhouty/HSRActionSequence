@@ -1,0 +1,12 @@
+{
+  "limitPreset": "自定义",
+  "customLimit": "210",
+  "displayedLimit": "210",
+  "characters": [
+    { "id": "arch", "kind": "角色", "name": "红A", "speed": "154", "techniqueOn": true },
+    { "id": "nova", "kind": "角色", "name": "姬子·启行", "speed": "120", "eidolon": 2, "techniqueOn": false },
+    { "id": "ally", "kind": "角色", "name": "三月七", "speed": "172", "techniqueOn": false }
+  ],
+  "skillOverrides": { "ally-1": "FE", "arch-1": "5E", "arch-1-ea3": "F", "arch-1-ea3-reset": "3E", "arch-1-ea3-reset-ea2": "A", "arch-2": "AQ" },
+  "resourceValues": { "ally-1": { "红A追击": "3" } }
+}

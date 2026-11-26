@@ -1,0 +1,13 @@
+{
+  "characters": [
+    { "name": "白厄", "speed": 135 },
+    { "name": "花火", "speed": 160 },
+    { "name": "知更鸟", "speed": 155 },
+    { "name": "刻律德菈", "speed": 160 }
+  ],
+  "limit": 300,
+  "actions": [
+    { "actor": "花火", "action_no": 1, "skill": "E", "target": "白厄" },
+    { "actor": "知更鸟", "action_no": 1, "skill": "Q" }
+  ]
+}

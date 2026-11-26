@@ -1,0 +1,11 @@
+{
+  "team": "phainon-bronya-sparkle-robin",
+  "config": {
+    "limit": 300,
+    "phainon": { "speed": 111, "attack": 3000, "baseAttack": 1300, "critRate": 1, "critDamage": 1.9, "damageBonus": 0.388, "eidolon": 2, "technique": true },
+    "bronya": { "speed": 155, "critDamage": 1.73, "energyRegen": 0.2444, "sets": { "308": 2 } },
+    "support": { "speed": 165, "critDamage": 1.85, "energyRegen": 0.2444, "technique": true, "lightCone": 21018, "refinement": 5, "sets": { "308": 2, "110": 4 } },
+    "robin": { "speed": 129, "attack": 4000, "baseAttack": 1200, "energyRegen": 0.2444, "technique": true, "sets": { "308": 2 } }
+  },
+  "search": {}
+}

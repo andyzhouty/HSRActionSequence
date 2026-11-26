@@ -1,0 +1,24 @@
+{
+  "team": "memory",
+  "config": {
+    "limit": 425,
+    "enemyCount": 5,
+    "members": [
+      {
+        "cid": "1413",
+        "eidolon": 6,
+        "speed": 128.3,
+        "memospriteOnField": true,
+        "lightcone": { "id": 23049, "superimpose": 1 },
+        "panel": { "atk": 1000, "hp": 9500, "def": 1000, "memospriteHp": 8600, "critRate": 0.65, "critDamage": 2, "damageBonus": 0.09, "energyRegen": 1.194 }
+      },
+      {
+        "cid": "8007",
+        "eidolon": 6,
+        "speed": 136,
+        "panel": { "atk": 1000, "hp": 5000, "def": 1000, "critRate": 1, "critDamage": 2, "damageBonus": 0.12, "energyRegen": 1.244 },
+        "trailblazer": { "initialEnergy": 160, "skillEvery": 2 }
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "characters": [
+    {
+      "name": "水砂",
+      "techniqueOn": true,
+      "eidolon": 0,
+      "kind": "角色",
+      "id": "aven",
+      "speed": "138"
+    },
+    {
+      "id": "ally",
+      "speed": "160",
+      "name": "大黑塔",
+      "kind": "角色"
+    },
+    {
+      "id": "enemy",
+      "speed": "200",
+      "name": "敌人",
+      "kind": "敌人"
+    }
+  ],
+  "customLimit": "400",
+  "resourceValues": {
+    "@aha-1": {
+      "热意": "10"
+    }
+  },
+  "skillOverrides": {
+    "aven-1": "EQ",
+    "aven-2": "E",
+    "ally-1": "E"
+  },
+  "displayedLimit": "400",
+  "limitPreset": "自定义"
+}

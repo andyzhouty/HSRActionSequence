@@ -1,0 +1,18 @@
+{
+  "team": "ellen-astra-core",
+  "config": {
+    "enemyCount": 1,
+    "ellen": { "atk": 2000, "critRate": 0.75, "critDamage": 1, "damageBonus": 0.1 },
+    "astra": { "atk": 1800, "critRate": 0.5, "critDamage": 1, "damageBonus": 0 }
+  },
+  "search": {
+    "allowExpectedDamage": true,
+    "limit": 300,
+    "ellenSpeed": 101,
+    "astraSpeed": 165.832,
+    "enemySpeed": 205,
+    "enemyEnergy": 10,
+    "ellenInitialEnergy": 120,
+    "astraInitialEnergy": 120
+  }
+}

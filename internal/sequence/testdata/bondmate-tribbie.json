@@ -1,0 +1,14 @@
+{
+  "limitPreset": "自定义",
+  "customLimit": "300",
+  "displayedLimit": "300",
+  "characters": [
+    { "id": "dan", "kind": "角色", "name": "丹恒·腾荒", "speed": "135", "eidolon": 2, "techniqueOn": false },
+    { "id": "white", "kind": "角色", "name": "白厄", "speed": "120", "eidolon": 2, "techniqueOn": false },
+    { "id": "tribbie", "kind": "角色", "name": "缇宝", "speed": "115", "eidolon": 6, "techniqueOn": false },
+    { "id": "cyrene", "kind": "角色", "name": "昔涟", "speed": "160", "techniqueOn": false }
+  ],
+  "bondmateTarget": "white",
+  "skillOverrides": { "white-1": "AQ", "white-1-domain-0": "EA", "white-1-domain-1": "A", "cyrene-1": "AQ", "tribbie-1": "AQ", "dan-2": "AQ" },
+  "odeSelections": { "cyrene-1-memosprite-Q": { "targetId": "dan", "odeCode": "earth" } }
+}

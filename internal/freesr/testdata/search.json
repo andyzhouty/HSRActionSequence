@@ -1,0 +1,5 @@
+{
+  "team": "ellen-astra-core",
+  "config": { "enemyCount": 1 },
+  "search": { "limit": 300, "enemySpeed": 205, "enemyEnergy": 10, "allowExpectedDamage": true, "refine": {} }
+}

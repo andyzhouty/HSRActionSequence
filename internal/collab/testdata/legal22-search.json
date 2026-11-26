@@ -1,0 +1,128 @@
+{
+  "team": "ellen-astra-core",
+  "config": {
+    "enemyCount": 1,
+    "ellen": {
+      "atk": 2438.620632,
+      "critRate": 1.0250000000000001,
+      "critDamage": 1.9220000000000002,
+      "damageBonus": 0.5327999999999999,
+      "baseAttack": 1285.9560000000001,
+      "sets": {
+        "134": 4,
+        "318": 2
+      },
+      "cone": 24000,
+      "superimpose": 5
+    },
+    "astra": {
+      "atk": 2716.115472,
+      "critRate": 0.49,
+      "critDamage": 0.66,
+      "damageBonus": 0.224,
+      "baseAttack": 1083.096,
+      "sets": {
+        "134": 4,
+        "317": 2
+      },
+      "cone": 21018,
+      "superimpose": 5
+    }
+  },
+  "search": {
+    "allowExpectedDamage": true,
+    "limit": 300,
+    "ellenSpeed": 101,
+    "ellenBaseSpeed": 96,
+    "ellenInitialEnergy": 120,
+    "ellenEnergyRegen": 0.1943999999999999,
+    "ellenTechnique": true,
+    "astraSpeed": 165.832,
+    "astraBaseSpeed": 99,
+    "astraInitialEnergy": 120,
+    "astraEnergyRegen": 0.24439999999999995,
+    "astraTechnique": true,
+    "enemySpeed": 205,
+    "enemyEnergy": 10,
+    "huohuo": {
+      "atk": 1377.684,
+      "critRate": 0.05,
+      "critDamage": 0.5,
+      "damageBonus": 0,
+      "baseAttack": 1024.884,
+      "sets": {
+        "125": 4,
+        "317": 2
+      },
+      "cone": 21007,
+      "superimpose": 5,
+      "speed": 166.112,
+      "baseSpeed": 98,
+      "energyRegen": 0.24439999999999995,
+      "rank": 1,
+      "hp": 6505.8084,
+      "enhanced": true
+    },
+    "memoryTrailblazer": {
+      "atk": 1575.4636800000003,
+      "critRate": 0.13,
+      "critDamage": 2.7969999999999997,
+      "damageBonus": 0,
+      "baseAttack": 1072.5120000000002,
+      "sets": {
+        "127": 4,
+        "317": 2
+      },
+      "cone": 24005,
+      "superimpose": 5,
+      "speed": 170.29200000000003,
+      "baseSpeed": 103,
+      "energyRegen": 0.244394,
+      "rank": 6,
+      "initialEnergy": 80,
+      "technique": true,
+      "memSpeed": 130
+    },
+    "fixedPolicy": {
+      "enhancedMinBite": 4,
+      "ellenUltimateMinBite": 3,
+      "naturalPatterns": {
+        "1217": [
+          "E",
+          "A"
+        ],
+        "1515": [
+          "E",
+          "A",
+          "A",
+          "A"
+        ]
+      },
+      "ultimateOrder": [
+        "1514",
+        "1217",
+        "1515",
+        "8007"
+      ],
+      "ultimateMinAv": {
+        "1217": [
+          0
+        ],
+        "1514": [
+          50,
+          175
+        ],
+        "1515": [
+          25,
+          150
+        ],
+        "8007": [
+          60,
+          100,
+          295
+        ]
+      },
+      "memSupportTiming": "beforeAnyQ"
+    }
+  }
+}

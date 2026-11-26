@@ -1,0 +1,274 @@
+{
+  "team": "memory",
+  "config": {
+    "limit": 300,
+    "enemyCount": 5,
+    "allowExpectedDamage": true,
+    "members": [
+      {
+        "cid": "1407",
+        "eidolon": 2,
+        "lightcone": {
+          "id": 23040,
+          "superimpose": 1
+        },
+        "build": {
+          "relics": [
+            {
+              "slot": "head",
+              "setId": "124"
+            },
+            {
+              "slot": "hands",
+              "setId": "124"
+            },
+            {
+              "slot": "body",
+              "setId": "124",
+              "main": {
+                "property": "CriticalDamageBase"
+              }
+            },
+            {
+              "slot": "feet",
+              "setId": "124",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            },
+            {
+              "slot": "sphere",
+              "setId": "319",
+              "main": {
+                "property": "QuantumAddedRatio"
+              }
+            },
+            {
+              "slot": "rope",
+              "setId": "319",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            }
+          ],
+          "substats": [
+            {
+              "property": "HPAddedRatio",
+              "count": 18
+            },
+            {
+              "property": "CriticalChanceBase",
+              "count": 6
+            },
+            {
+              "property": "CriticalDamageBase",
+              "count": 12
+            },
+            {
+              "property": "SpeedDelta",
+              "count": 2
+            }
+          ]
+        },
+        "memospriteOnField": false
+      },
+      {
+        "cid": "1409",
+        "eidolon": 2,
+        "lightcone": {
+          "id": 23042,
+          "superimpose": 1
+        },
+        "build": {
+          "relics": [
+            {
+              "slot": "head",
+              "setId": "125"
+            },
+            {
+              "slot": "hands",
+              "setId": "125"
+            },
+            {
+              "slot": "body",
+              "setId": "125",
+              "main": {
+                "property": "HealRatioBase"
+              }
+            },
+            {
+              "slot": "feet",
+              "setId": "125",
+              "main": {
+                "property": "SpeedDelta"
+              }
+            },
+            {
+              "slot": "sphere",
+              "setId": "320",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            },
+            {
+              "slot": "rope",
+              "setId": "320",
+              "main": {
+                "property": "SPRatioBase"
+              }
+            }
+          ],
+          "substats": [
+            {
+              "property": "SpeedDelta",
+              "count": 13
+            },
+            {
+              "property": "HPAddedRatio",
+              "count": 12
+            },
+            {
+              "property": "StatusResistanceBase",
+              "count": 4
+            }
+          ]
+        },
+        "memospriteOnField": true
+      },
+      {
+        "cid": "1413",
+        "eidolon": 2,
+        "lightcone": {
+          "id": 23049,
+          "superimpose": 1
+        },
+        "build": {
+          "relics": [
+            {
+              "slot": "head",
+              "setId": "127"
+            },
+            {
+              "slot": "hands",
+              "setId": "127"
+            },
+            {
+              "slot": "body",
+              "setId": "127",
+              "main": {
+                "property": "CriticalDamageBase"
+              }
+            },
+            {
+              "slot": "feet",
+              "setId": "127",
+              "main": {
+                "property": "SpeedDelta"
+              }
+            },
+            {
+              "slot": "sphere",
+              "setId": "319",
+              "main": {
+                "property": "IceAddedRatio"
+              }
+            },
+            {
+              "slot": "rope",
+              "setId": "319",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            }
+          ],
+          "substats": [
+            {
+              "property": "HPAddedRatio",
+              "count": 12
+            },
+            {
+              "property": "CriticalChanceBase",
+              "count": 8
+            },
+            {
+              "property": "CriticalDamageBase",
+              "count": 10
+            },
+            {
+              "property": "SpeedDelta",
+              "count": 4
+            }
+          ]
+        },
+        "memospriteOnField": true
+      },
+      {
+        "cid": "1415",
+        "eidolon": 2,
+        "lightcone": {
+          "id": 23052,
+          "superimpose": 1
+        },
+        "build": {
+          "relics": [
+            {
+              "slot": "head",
+              "setId": "127"
+            },
+            {
+              "slot": "hands",
+              "setId": "127"
+            },
+            {
+              "slot": "body",
+              "setId": "127",
+              "main": {
+                "property": "CriticalDamageBase"
+              }
+            },
+            {
+              "slot": "feet",
+              "setId": "127",
+              "main": {
+                "property": "SpeedDelta"
+              }
+            },
+            {
+              "slot": "sphere",
+              "setId": "323",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            },
+            {
+              "slot": "rope",
+              "setId": "323",
+              "main": {
+                "property": "HPAddedRatio"
+              }
+            }
+          ],
+          "substats": [
+            {
+              "property": "SpeedDelta",
+              "count": 8
+            },
+            {
+              "property": "HPAddedRatio",
+              "count": 12
+            },
+            {
+              "property": "CriticalDamageBase",
+              "count": 10
+            },
+            {
+              "property": "CriticalChanceBase",
+              "count": 6
+            }
+          ]
+        },
+        "memospriteOnField": true
+      }
+    ]
+  }
+}

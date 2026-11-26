@@ -1,0 +1,2341 @@
+{
+  "version": "4.7.53",
+  "characters": {
+    "1514": {
+      "name": "艾莲",
+      "path": "Warrior",
+      "ultimateCost": 240,
+      "stats": {
+        "0": {
+          "attack_base": 102.96,
+          "attack_add": 5.148,
+          "defence_base": 72.6,
+          "defence_add": 3.63,
+          "hp_base": 163.68,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 4000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111011,
+              "item_num": 5,
+              "rarity": "NotNormal"
+            }
+          ]
+        },
+        "1": {
+          "attack_base": 144.144,
+          "attack_add": 5.148,
+          "defence_base": 101.64,
+          "defence_add": 3.63,
+          "hp_base": 229.152,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 8000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111011,
+              "item_num": 10,
+              "rarity": "NotNormal"
+            }
+          ]
+        },
+        "2": {
+          "attack_base": 185.328,
+          "attack_add": 5.148,
+          "defence_base": 130.68,
+          "defence_add": 3.63,
+          "hp_base": 294.624,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 16000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111012,
+              "item_num": 6,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110433,
+              "item_num": 3,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "3": {
+          "attack_base": 226.512,
+          "attack_add": 5.148,
+          "defence_base": 159.72,
+          "defence_add": 3.63,
+          "hp_base": 360.096,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 40000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111012,
+              "item_num": 9,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110433,
+              "item_num": 7,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "4": {
+          "attack_base": 267.696,
+          "attack_add": 5.148,
+          "defence_base": 188.76,
+          "defence_add": 3.63,
+          "hp_base": 425.568,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 80000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111013,
+              "item_num": 6,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 110433,
+              "item_num": 20,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "5": {
+          "attack_base": 308.88,
+          "attack_add": 5.148,
+          "defence_base": 217.8,
+          "defence_add": 3.63,
+          "hp_base": 491.04,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 160000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111013,
+              "item_num": 9,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 110433,
+              "item_num": 35,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "6": {
+          "attack_base": 350.064,
+          "attack_add": 5.148,
+          "defence_base": 246.84,
+          "defence_add": 3.63,
+          "hp_base": 556.512,
+          "hp_add": 8.184,
+          "speed_base": 96,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 125,
+          "cost": []
+        }
+      },
+      "ranks": {
+        "1": {
+          "id": 151401,
+          "name": "情绪整装待发",
+          "desc": "艾莲回合开始时恢复<unbreak>#2[i]</unbreak>点【咬合力】，艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害无视目标 <unbreak>#3[i]%</unbreak>的防御力。若本次【冰海潜游式】消耗了6点【咬合力】，本次攻击结束后艾莲<u>行动提前</u><unbreak>#1[i]%</unbreak>。",
+          "icon": "SkillIcon_1514_Rank1.png",
+          "param_list": [
+            0.25,
+            4,
+            0.36
+          ],
+          "extra": {
+            "10000001": {
+              "name": "行动提前",
+              "desc": "使目标在下次行动前的等待间隔缩短。",
+              "param": []
+            }
+          }
+        },
+        "2": {
+          "id": 151402,
+          "name": "对镜子捏出笑脸",
+          "desc": "艾莲施放【冰海潜游式】后，【鲨牙布】立即施放一次<u>追加攻击</u>。【鲨牙布】每次施放攻击时使艾莲恢复<unbreak>#1[i]</unbreak>点能量与<unbreak>#3[i]</unbreak>点【咬合力】，并使艾莲下一次【冰海潜游式】造成的所有伤害的暴击伤害提高<unbreak>#2[i]%</unbreak>，该效果不可叠加。",
+          "icon": "SkillIcon_1514_Rank2.png",
+          "param_list": [
+            5,
+            0.4,
+            1
+          ],
+          "extra": {
+            "10000004": {
+              "name": "追加攻击",
+              "desc": "满足条件时自动触发的效果，对目标施放1次额外的攻击。",
+              "param": []
+            }
+          }
+        },
+        "3": {
+          "id": 151403,
+          "name": "清晨是糖果味的",
+          "desc": "战技等级+2，最多不超过<unbreak>15</unbreak>级；天赋等级+2，最多不超过<unbreak>15</unbreak>级。",
+          "icon": "SkillIcon_1514_BP.png",
+          "param_list": [],
+          "extra": {}
+        },
+        "4": {
+          "id": 151404,
+          "name": "总之，将爱心奉上",
+          "desc": "艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害的冰属性<u>抗性穿透</u>提高 <unbreak>#1[i]%</unbreak>。",
+          "icon": "SkillIcon_1514_Rank4.png",
+          "param_list": [
+            0.12
+          ],
+          "extra": {
+            "30000005": {
+              "name": "抗性穿透",
+              "desc": "当造成伤害时，无视敌方目标的一部分对应伤害属性的抗性值。",
+              "param": []
+            }
+          }
+        },
+        "5": {
+          "id": 151405,
+          "name": "放学后，游入海洋",
+          "desc": "终结技等级+2，最多不超过<unbreak>15</unbreak>级；普攻等级+1，最多不超过<unbreak>10</unbreak>级。",
+          "icon": "SkillIcon_1514_Ultra.png",
+          "param_list": [],
+          "extra": {}
+        },
+        "6": {
+          "id": 151406,
+          "name": "吃饱睡饱免打扰",
+          "desc": "艾莲施放【冰海潜游式】时，本次【冰海潜游式】造成的所有伤害冰属性<u>抗性穿透</u>提高<unbreak>#4[i]%</unbreak>，对敌方随机单体目标造成伤害的次数增加<unbreak>#5[i]</unbreak>次。艾莲施放终结技后，获得<unbreak>#1[i]</unbreak>层【狂宴时刻】，【狂宴时刻】的持有上限为<unbreak>#2[i]</unbreak>层。持有【狂宴时刻】时，艾莲回合结束或【零号连线】结束后，立即消耗1层【狂宴时刻】，艾莲获得1个可插入施放终结技的<u>额外回合</u>，并回复<unbreak>#3[i]</unbreak>点咬合力。",
+          "icon": "SkillIcon_1514_Rank6.png",
+          "param_list": [
+            1,
+            1,
+            6,
+            0.2,
+            3
+          ],
+          "extra": {
+            "10000000": {
+              "name": "额外回合",
+              "desc": "获得1个不消耗回合数的额外回合，在此回合中无法插入施放终结技。",
+              "param": []
+            },
+            "30000005": {
+              "name": "抗性穿透",
+              "desc": "当造成伤害时，无视敌方目标的一部分对应伤害属性的抗性值。",
+              "param": []
+            }
+          }
+        }
+      },
+      "skills": {
+        "151401": {
+          "name": "利齿修剪法",
+          "description": "对指定敌方单体造成等同于艾莲<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的冰属性伤害。",
+          "energyGain": 20,
+          "levels": {
+            "1": [
+              0.5
+            ],
+            "2": [
+              0.6
+            ],
+            "3": [
+              0.7
+            ],
+            "4": [
+              0.8
+            ],
+            "5": [
+              0.9
+            ],
+            "6": [
+              1
+            ],
+            "7": [
+              1.1
+            ],
+            "8": [
+              1.2
+            ],
+            "9": [
+              1.3
+            ],
+            "10": [
+              1.4
+            ]
+          }
+        },
+        "151402": {
+          "name": "暴风雪特调",
+          "description": "获得<unbreak>#3[i]</unbreak>点【咬合力】。使指定敌方单体陷入【咬痕】状态，受到的普攻伤害提高<color=#f29e38ff><unbreak>#5[i]%</unbreak></color>，随后对该目标造成等同于艾莲<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的冰属性伤害，同时对相邻目标造成等同于艾莲<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>攻击力的冰属性伤害。我方目标回合开始或行动时，若场上不存在陷入【咬痕】状态的敌方目标，艾莲使当前生命值最高的敌方目标陷入【咬痕】状态。",
+          "energyGain": 30,
+          "levels": {
+            "1": [
+              2,
+              1.2,
+              1,
+              3,
+              0.1
+            ],
+            "2": [
+              2.2,
+              1.32,
+              1,
+              3,
+              0.11
+            ],
+            "3": [
+              2.4,
+              1.44,
+              1,
+              3,
+              0.12
+            ],
+            "4": [
+              2.6,
+              1.56,
+              1,
+              3,
+              0.13
+            ],
+            "5": [
+              2.8,
+              1.68,
+              1,
+              3,
+              0.14
+            ],
+            "6": [
+              3,
+              1.8,
+              1,
+              3,
+              0.15
+            ],
+            "7": [
+              3.25,
+              1.95,
+              1,
+              3,
+              0.1625
+            ],
+            "8": [
+              3.5,
+              2.1,
+              1,
+              3,
+              0.175
+            ],
+            "9": [
+              3.75,
+              2.25,
+              1,
+              3,
+              0.1875
+            ],
+            "10": [
+              4,
+              2.4,
+              1,
+              3,
+              0.2
+            ],
+            "11": [
+              4.2,
+              2.52,
+              1,
+              3,
+              0.21
+            ],
+            "12": [
+              4.4,
+              2.64,
+              1,
+              3,
+              0.22
+            ],
+            "13": [
+              4.6,
+              2.76,
+              1,
+              3,
+              0.23
+            ],
+            "14": [
+              4.8,
+              2.88,
+              1,
+              3,
+              0.24
+            ],
+            "15": [
+              5,
+              3,
+              1,
+              3,
+              0.25
+            ]
+          }
+        },
+        "151403": {
+          "name": "欢迎来到冰河纪",
+          "description": "对敌方全体造成等同于艾莲<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的冰属性伤害。并对处于【咬痕】状态的敌方目标额外造成等同于艾莲<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>攻击力的冰属性伤害。",
+          "energyGain": 5,
+          "levels": {
+            "1": [
+              2,
+              1.2
+            ],
+            "2": [
+              2.2,
+              1.32
+            ],
+            "3": [
+              2.4,
+              1.44
+            ],
+            "4": [
+              2.6,
+              1.56
+            ],
+            "5": [
+              2.8,
+              1.68
+            ],
+            "6": [
+              3,
+              1.8
+            ],
+            "7": [
+              3.25,
+              1.95
+            ],
+            "8": [
+              3.5,
+              2.1
+            ],
+            "9": [
+              3.75,
+              2.25
+            ],
+            "10": [
+              4,
+              2.4
+            ],
+            "11": [
+              4.2,
+              2.52
+            ],
+            "12": [
+              4.4,
+              2.64
+            ],
+            "13": [
+              4.6,
+              2.76
+            ],
+            "14": [
+              4.8,
+              2.88
+            ],
+            "15": [
+              5,
+              3
+            ]
+          }
+        },
+        "151404": {
+          "name": "邦布帮帮",
+          "description": "战斗开始时召唤【鲨牙布】，【鲨牙布】初始拥有<unbreak>#1[i]</unbreak>点速度。【鲨牙布】行动时发起<u>追加攻击</u>，对敌方单体造成等同于艾莲<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>攻击力的冰属性伤害，【鲨牙布】会优先攻击陷入【咬痕】状态的目标。\\n 艾莲拥有6点【咬合力】上限，我方角色施放普攻、战技、终结技进行攻击时，使艾莲获得<unbreak>#3[i]</unbreak>点【咬合力】。\\n【冰海潜游式】无法触发【邦布帮帮】的效果获得【咬合力】。",
+          "energyGain": 5,
+          "levels": {
+            "1": [
+              200,
+              3,
+              1
+            ],
+            "2": [
+              200,
+              3.3,
+              1
+            ],
+            "3": [
+              200,
+              3.6,
+              1
+            ],
+            "4": [
+              200,
+              3.9,
+              1
+            ],
+            "5": [
+              200,
+              4.2,
+              1
+            ],
+            "6": [
+              200,
+              4.5,
+              1
+            ],
+            "7": [
+              200,
+              4.875,
+              1
+            ],
+            "8": [
+              200,
+              5.25,
+              1
+            ],
+            "9": [
+              200,
+              5.625,
+              1
+            ],
+            "10": [
+              200,
+              6,
+              1
+            ],
+            "11": [
+              200,
+              6.3,
+              1
+            ],
+            "12": [
+              200,
+              6.6,
+              1
+            ],
+            "13": [
+              200,
+              6.9,
+              1
+            ],
+            "14": [
+              200,
+              7.2,
+              1
+            ],
+            "15": [
+              200,
+              7.5,
+              1
+            ]
+          }
+        },
+        "151405": {
+          "name": "零号连线",
+          "description": "队伍中包含<unbreak>耀嘉音</unbreak>时：\\n艾莲施放终结技后，解除<unbreak>耀嘉音</unbreak>的<u>控制类负面状态</u>，随后自动施放1次【冰海潜游式】，再立即触发<unbreak>耀嘉音</unbreak>的【共舞，跃动轻音】，随后使<unbreak>耀嘉音</unbreak>获得1个可插入施放终结技的<u>额外回合</u>。\\n<unbreak>耀嘉音</unbreak>施放终结技后，解除<unbreak>艾莲</unbreak>的<u>控制类负面状态</u>，随后自动施放1次【高歌，倾落华彩】，再立即触发艾莲的【利齿修剪法】，本次【利齿修剪法】使艾莲获得1点【咬合力】，该次攻击结束后，再触发1次艾莲的【冰海潜游式】。\\n由【零号连线】触发的攻击在选择主目标时，均优先选择陷入【咬痕】状态的敌方目标。\\n由【零号连线】触发的普攻均不恢复战技点，由【零号连线】触发的【冰海潜游式】均不消耗【咬合力】，并额外对随机敌方单体造成等同于艾莲<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标，共弹射<unbreak>#2[i]</unbreak>次。",
+          "energyGain": 5,
+          "levels": {
+            "1": [
+              1,
+              3
+            ],
+            "2": [
+              1.1,
+              3
+            ],
+            "3": [
+              1.2,
+              3
+            ],
+            "4": [
+              1.3,
+              3
+            ],
+            "5": [
+              1.4,
+              3
+            ],
+            "6": [
+              1.5,
+              3
+            ],
+            "7": [
+              1.625,
+              3
+            ],
+            "8": [
+              1.75,
+              3
+            ],
+            "9": [
+              1.875,
+              3
+            ],
+            "10": [
+              2,
+              3
+            ],
+            "11": [
+              2.1,
+              3
+            ],
+            "12": [
+              2.2,
+              3
+            ],
+            "13": [
+              2.3,
+              3
+            ],
+            "14": [
+              2.4,
+              3
+            ],
+            "15": [
+              2.5,
+              3
+            ]
+          }
+        },
+        "151406": {
+          "name": "攻击",
+          "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+          "energyGain": 0,
+          "levels": {
+            "1": []
+          }
+        },
+        "151407": {
+          "name": "狩猎巡游",
+          "description": "使用秘技后进入持续<unbreak>#1[i]</unbreak>秒的【巡游】状态。【巡游】状态下会快速向前移动，在快速移动的过程中可抵挡敌人的所有攻击。【巡游】状态下施放攻击或停止移动可以提前结束持续时间，主动攻击敌人进入战斗后，使自身获得<unbreak>#2[i]</unbreak>点【咬合力】并恢复<unbreak>#3[i]</unbreak>点能量，并对敌方全体造成等同于艾莲<unbreak>#4[i]%</unbreak>攻击力的冰属性伤害。",
+          "energyGain": 0,
+          "levels": {
+            "1": [
+              20,
+              3,
+              10,
+              0.5
+            ]
+          }
+        },
+        "151408": {
+          "name": "冰海潜游式",
+          "description": "消耗所有【咬合力】，使主目标陷入【咬痕】状态并对其造成等同于艾莲<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的冰属性伤害，对相邻目标造成等同于艾莲<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>攻击力的冰属性伤害。\\n激活条件：当【咬合力】大于等于3时激活【冰海潜游式】，消耗的【咬合力】大于3时，每额外消耗1个【咬合力】，则对随机敌方单体造成1次等同于艾莲<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标。\\n此次攻击不恢复战技点。",
+          "energyGain": 20,
+          "levels": {
+            "1": [
+              2,
+              1.2,
+              1
+            ],
+            "2": [
+              2.4,
+              1.44,
+              1.2
+            ],
+            "3": [
+              2.8,
+              1.68,
+              1.4
+            ],
+            "4": [
+              3.2,
+              1.92,
+              1.6
+            ],
+            "5": [
+              3.6,
+              2.16,
+              1.8
+            ],
+            "6": [
+              4,
+              2.4,
+              2
+            ],
+            "7": [
+              4.4,
+              2.64,
+              2.2
+            ],
+            "8": [
+              4.8,
+              2.88,
+              2.4
+            ],
+            "9": [
+              5.2,
+              3.12,
+              2.6
+            ],
+            "10": [
+              5.6,
+              3.36,
+              2.8
+            ]
+          }
+        },
+        "151410": {
+          "name": "冰海潜游式",
+          "description": null,
+          "energyGain": 20,
+          "levels": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": [],
+            "7": [],
+            "8": [],
+            "9": [],
+            "10": []
+          }
+        },
+        "151412": {
+          "name": "利齿修剪法",
+          "description": null,
+          "energyGain": 20,
+          "levels": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": [],
+            "7": [],
+            "8": [],
+            "9": [],
+            "10": []
+          }
+        },
+        "151418": {
+          "name": "冰海潜游式",
+          "description": null,
+          "energyGain": 20,
+          "levels": {
+            "1": [
+              2,
+              1.2
+            ],
+            "2": [
+              2.2,
+              1.44
+            ],
+            "3": [
+              2.4,
+              1.68
+            ],
+            "4": [
+              2.6,
+              1.92
+            ],
+            "5": [
+              2.8,
+              2.16
+            ],
+            "6": [
+              3,
+              2.4
+            ],
+            "7": [
+              3.25,
+              2.64
+            ],
+            "8": [
+              3.5,
+              2.88
+            ],
+            "9": [
+              3.75,
+              3.12
+            ],
+            "10": [
+              4,
+              3.36
+            ]
+          }
+        }
+      },
+      "traces": {
+        "1514001": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1514002": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1514003": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1514004": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1514007": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1514101": {
+          "description": "每有1名除艾莲以外的我方目标为艾莲提供至少1个仍在生效的增益效果，艾莲的暴击伤害提高<unbreak>#1[i]%</unbreak>，最多计入2名我方目标。计入2名我方目标时，艾莲造成的伤害额外提高<unbreak>#2[i]%</unbreak>。",
+          "parameters": [
+            0.64,
+            0.48
+          ],
+          "bonuses": []
+        },
+        "1514102": {
+          "description": "战斗开始时，艾莲获得<unbreak>#1[i]</unbreak>点【咬合力】。当【咬合力】达到上限后，艾莲每额外获得 1 点【咬合力】，使艾莲行动提前 <unbreak>#2[i]%</unbreak>，该效果艾莲每回合可触发<unbreak>#3[i]</unbreak>次，艾莲自身回合结束时重置该次数。",
+          "parameters": [
+            3,
+            0.1,
+            2
+          ],
+          "bonuses": []
+        },
+        "1514103": {
+          "description": "【鲨牙布】攻击目标后，艾莲获得<unbreak>#1[i]</unbreak>点【咬合力】，该效果每次【鲨牙布】行动最多触发1次。",
+          "parameters": [
+            1
+          ],
+          "bonuses": []
+        },
+        "1514201": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "CriticalChanceBase",
+              "value": 0.027,
+              "name": "暴击率"
+            }
+          ]
+        },
+        "1514202": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "IceAddedRatio",
+              "value": 0.032,
+              "name": "冰属性伤害提高"
+            }
+          ]
+        },
+        "1514203": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "CriticalChanceBase",
+              "value": 0.027,
+              "name": "暴击率"
+            }
+          ]
+        },
+        "1514204": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "SpeedDelta",
+              "value": 2,
+              "name": "速度"
+            }
+          ]
+        },
+        "1514205": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "CriticalChanceBase",
+              "value": 0.04,
+              "name": "暴击率"
+            }
+          ]
+        },
+        "1514206": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "IceAddedRatio",
+              "value": 0.048,
+              "name": "冰属性伤害提高"
+            }
+          ]
+        },
+        "1514207": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "CriticalChanceBase",
+              "value": 0.04,
+              "name": "暴击率"
+            }
+          ]
+        },
+        "1514208": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "SpeedDelta",
+              "value": 3,
+              "name": "速度"
+            }
+          ]
+        },
+        "1514209": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "IceAddedRatio",
+              "value": 0.064,
+              "name": "冰属性伤害提高"
+            }
+          ]
+        },
+        "1514210": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "CriticalChanceBase",
+              "value": 0.053,
+              "name": "暴击率"
+            }
+          ]
+        }
+      }
+    },
+    "1515": {
+      "name": "耀嘉音",
+      "path": "Shaman",
+      "ultimateCost": 240,
+      "stats": {
+        "0": {
+          "attack_base": 89.76,
+          "attack_add": 4.488,
+          "defence_base": 62.7,
+          "defence_add": 3.135,
+          "hp_base": 168.96,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 4000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111001,
+              "item_num": 5,
+              "rarity": "NotNormal"
+            }
+          ]
+        },
+        "1": {
+          "attack_base": 125.664,
+          "attack_add": 4.488,
+          "defence_base": 87.78,
+          "defence_add": 3.135,
+          "hp_base": 236.544,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 8000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111001,
+              "item_num": 10,
+              "rarity": "NotNormal"
+            }
+          ]
+        },
+        "2": {
+          "attack_base": 161.568,
+          "attack_add": 4.488,
+          "defence_base": 112.86,
+          "defence_add": 3.135,
+          "hp_base": 304.128,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 16000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111002,
+              "item_num": 6,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110443,
+              "item_num": 3,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "3": {
+          "attack_base": 197.472,
+          "attack_add": 4.488,
+          "defence_base": 137.94,
+          "defence_add": 3.135,
+          "hp_base": 371.712,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 40000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111002,
+              "item_num": 9,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110443,
+              "item_num": 7,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "4": {
+          "attack_base": 233.376,
+          "attack_add": 4.488,
+          "defence_base": 163.02,
+          "defence_add": 3.135,
+          "hp_base": 439.296,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 80000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111003,
+              "item_num": 6,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 110443,
+              "item_num": 20,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "5": {
+          "attack_base": 269.28,
+          "attack_add": 4.488,
+          "defence_base": 188.1,
+          "defence_add": 3.135,
+          "hp_base": 506.88,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": [
+            {
+              "item_id": 2,
+              "item_num": 160000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111003,
+              "item_num": 9,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 110443,
+              "item_num": 35,
+              "rarity": "VeryRare"
+            }
+          ]
+        },
+        "6": {
+          "attack_base": 305.184,
+          "attack_add": 4.488,
+          "defence_base": 213.18,
+          "defence_add": 3.135,
+          "hp_base": 574.464,
+          "hp_add": 8.448,
+          "speed_base": 99,
+          "critical_chance": 0.05,
+          "critical_damage": 0.5,
+          "base_aggro": 100,
+          "cost": []
+        }
+      },
+      "ranks": {
+        "1": {
+          "id": 151501,
+          "name": "用鼓点，让群星律动",
+          "desc": "结界持续期间，我方角色施放造成普攻伤害的攻击后，对命中目标中当前生命值最高的目标额外造成1次等同于本次攻击总伤害值<unbreak>#1[i]%</unbreak>的<u>真实伤害</u>。行迹【鎏金乐章】的能量恢复效果提高至<unbreak>#2[i]</unbreak>点。",
+          "icon": "SkillIcon_1515_Rank1.png",
+          "param_list": [
+            0.24,
+            20
+          ],
+          "extra": {
+            "10000017": {
+              "name": "真实伤害",
+              "desc": "不受任何效果所影响的无属性伤害，本次伤害不视为造成了1次攻击。",
+              "param": []
+            }
+          }
+        },
+        "2": {
+          "id": 151502,
+          "name": "夕阳落入她眼眸",
+          "desc": "战技使我方全体目标的攻击力额外提高，提高数值等同于耀嘉音攻击力的<unbreak>#1[i]%</unbreak>。天赋【切分音】的伤害提高效果对除普攻外的其他攻击类型也会生效。",
+          "icon": "SkillIcon_1515_Rank2.png",
+          "param_list": [
+            0.12
+          ],
+          "extra": {}
+        },
+        "3": {
+          "id": 151503,
+          "name": "嘘~不要告诉风儿",
+          "desc": "战技等级+2，最多不超过<unbreak>15</unbreak>级；天赋等级+2，最多不超过<unbreak>15</unbreak>级。",
+          "icon": "SkillIcon_1515_BP.png",
+          "param_list": [],
+          "extra": {}
+        },
+        "4": {
+          "id": 151504,
+          "name": "一人的日子两面微糊",
+          "desc": "【高歌，倾落华彩】的伤害倍率提高原倍率的<unbreak>#2[i]%</unbreak>，终结技的伤害倍率提高原倍率的<unbreak>#1[i]%</unbreak>。",
+          "icon": "SkillIcon_1515_Rank4.png",
+          "param_list": [
+            1,
+            0.6
+          ],
+          "extra": {}
+        },
+        "5": {
+          "id": 151505,
+          "name": "刻录灵魂的唱针",
+          "desc": "终结技等级+2，最多不超过<unbreak>15</unbreak>级；普攻等级+1，最多不超过<unbreak>10</unbreak>级。",
+          "icon": "SkillIcon_1515_Ultra.png",
+          "param_list": [],
+          "extra": {}
+        },
+        "6": {
+          "id": 151506,
+          "name": "直到舞台亮灯",
+          "desc": "结界持续期间，我方全体目标全属性<u>抗性穿透</u>提高<unbreak>#1[i]%</unbreak>。耀嘉音施放终结技后固定恢复<unbreak>#2[i]</unbreak>点能量，每施放<unbreak>#3[i]</unbreak>次终结技后可再次触发该效果。战斗开始时，耀嘉音获得<unbreak>#4[i]</unbreak>个【切分音】。",
+          "icon": "SkillIcon_1515_Rank6.png",
+          "param_list": [
+            0.2,
+            240,
+            4,
+            10
+          ],
+          "extra": {
+            "30000005": {
+              "name": "抗性穿透",
+              "desc": "当造成伤害时，无视敌方目标的一部分对应伤害属性的抗性值。",
+              "param": []
+            }
+          }
+        }
+      },
+      "skills": {
+        "151501": {
+          "name": "旋足，跃动轻音",
+          "description": "对指定敌方单体造成等同于耀嘉音<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的量子属性伤害。",
+          "energyGain": 20,
+          "levels": {
+            "1": [
+              0.5
+            ],
+            "2": [
+              0.6
+            ],
+            "3": [
+              0.7
+            ],
+            "4": [
+              0.8
+            ],
+            "5": [
+              0.9
+            ],
+            "6": [
+              1
+            ],
+            "7": [
+              1.1
+            ],
+            "8": [
+              1.2
+            ],
+            "9": [
+              1.3
+            ],
+            "10": [
+              1.4
+            ]
+          }
+        },
+        "151502": {
+          "name": "虹光为你闪耀",
+          "description": "使我方全体目标攻击力提高，提高数值相当于耀嘉音攻击力的<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>点，同时使耀嘉音普攻强化为【高歌，倾落华彩】，持续<unbreak>#2[i]</unbreak>回合，自身每回合开始时持续回合数减1。",
+          "energyGain": 30,
+          "levels": {
+            "1": [
+              0.12,
+              3,
+              150
+            ],
+            "2": [
+              0.132,
+              3,
+              165
+            ],
+            "3": [
+              0.144,
+              3,
+              180
+            ],
+            "4": [
+              0.156,
+              3,
+              195
+            ],
+            "5": [
+              0.168,
+              3,
+              210
+            ],
+            "6": [
+              0.18,
+              3,
+              225
+            ],
+            "7": [
+              0.195,
+              3,
+              243.75
+            ],
+            "8": [
+              0.21,
+              3,
+              262.5
+            ],
+            "9": [
+              0.225,
+              3,
+              281.25
+            ],
+            "10": [
+              0.24,
+              3,
+              300
+            ],
+            "11": [
+              0.252,
+              3,
+              315
+            ],
+            "12": [
+              0.264,
+              3,
+              330
+            ],
+            "13": [
+              0.276,
+              3,
+              345
+            ],
+            "14": [
+              0.288,
+              3,
+              360
+            ],
+            "15": [
+              0.3,
+              3,
+              375
+            ]
+          }
+        },
+        "151503": {
+          "name": "星夜的安可曲",
+          "description": "对敌方全体造成等同于耀嘉音<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的量子属性伤害并展开结界，持续<unbreak>#2[i]</unbreak>回合，自身每回合开始时结界持续回合数减1。结界持续期间，使敌方全体受到的伤害提高<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>，我方角色施放普攻攻击敌方后，耀嘉音对本次普攻击中的目标造成1次等同于耀嘉音<color=#f29e38ff><unbreak>#4[i]%</unbreak></color>攻击力的量子属性<u>附加伤害</u>。",
+          "energyGain": 5,
+          "levels": {
+            "1": [
+              1.6,
+              4,
+              0.16,
+              0.2
+            ],
+            "2": [
+              1.76,
+              4,
+              0.176,
+              0.22
+            ],
+            "3": [
+              1.92,
+              4,
+              0.192,
+              0.24
+            ],
+            "4": [
+              2.08,
+              4,
+              0.208,
+              0.26
+            ],
+            "5": [
+              2.24,
+              4,
+              0.224,
+              0.28
+            ],
+            "6": [
+              2.4,
+              4,
+              0.24,
+              0.3
+            ],
+            "7": [
+              2.6,
+              4,
+              0.26,
+              0.325
+            ],
+            "8": [
+              2.8,
+              4,
+              0.28,
+              0.35
+            ],
+            "9": [
+              3,
+              4,
+              0.3,
+              0.375
+            ],
+            "10": [
+              3.2,
+              4,
+              0.32,
+              0.4
+            ],
+            "11": [
+              3.36,
+              4,
+              0.336,
+              0.42
+            ],
+            "12": [
+              3.52,
+              4,
+              0.352,
+              0.44
+            ],
+            "13": [
+              3.68,
+              4,
+              0.368,
+              0.46
+            ],
+            "14": [
+              3.84,
+              4,
+              0.384,
+              0.48
+            ],
+            "15": [
+              4,
+              4,
+              0.4,
+              0.5
+            ]
+          }
+        },
+        "151504": {
+          "name": "弹奏银河的讯息",
+          "description": "我方目标攻击敌方时，耀嘉音获得1个【切分音】，每个【切分音】使我方全体目标普攻造成的伤害提高<color=#f29e38ff><unbreak>#1[f1]%</unbreak></color>，该效果持续<unbreak>#2[i]</unbreak>回合，自身每回合开始时持续回合数减1。最多可获得<unbreak>#3[i]</unbreak>个【切分音】。",
+          "energyGain": 0,
+          "levels": {
+            "1": [
+              0.025,
+              3,
+              10
+            ],
+            "2": [
+              0.0275,
+              3,
+              10
+            ],
+            "3": [
+              0.03,
+              3,
+              10
+            ],
+            "4": [
+              0.0325,
+              3,
+              10
+            ],
+            "5": [
+              0.035,
+              3,
+              10
+            ],
+            "6": [
+              0.0375,
+              3,
+              10
+            ],
+            "7": [
+              0.040625,
+              3,
+              10
+            ],
+            "8": [
+              0.04375,
+              3,
+              10
+            ],
+            "9": [
+              0.046875,
+              3,
+              10
+            ],
+            "10": [
+              0.05,
+              3,
+              10
+            ],
+            "11": [
+              0.0525,
+              3,
+              10
+            ],
+            "12": [
+              0.055,
+              3,
+              10
+            ],
+            "13": [
+              0.0575,
+              3,
+              10
+            ],
+            "14": [
+              0.06,
+              3,
+              10
+            ],
+            "15": [
+              0.0625,
+              3,
+              10
+            ]
+          }
+        },
+        "151505": {
+          "name": "零号连线",
+          "description": "队伍中包含<unbreak>艾莲</unbreak>时：\\n耀嘉音施放终结技后，解除<unbreak>艾莲</unbreak>的<u>控制类负面状态</u>，随后自动施放1次【高歌，倾落华彩】，再立即触发<unbreak>艾莲</unbreak>的【利齿修剪法】，使<unbreak>艾莲</unbreak>获得1点【咬合力】。该次【利齿修剪法】的攻击结束后，再触发1次<unbreak>艾莲</unbreak>的【冰海潜游式】。\\n<unbreak>艾莲</unbreak>施放终结技后，解除耀嘉音的<u>控制类负面状态</u>，随后自动施放1次【冰海潜游式】，再立即触发耀嘉音的【共舞，跃动轻音】，随后使耀嘉音获得1个可插入施放终结技的<u>额外回合</u>。\\n由【零号连线】触发的攻击在选择主目标时，均优先选择陷入【咬痕】状态的敌方目标。\\n由【零号连线】触发的普攻均不恢复战技点，由【零号连线】触发的【冰海潜游式】均不消耗【咬合力】。\\n队伍中不包含<unbreak>艾莲</unbreak>时：耀嘉音施放终结技后额外恢复<unbreak>#1[i]</unbreak>点能量。",
+          "energyGain": 0,
+          "levels": {
+            "1": [
+              40
+            ],
+            "2": [
+              40
+            ],
+            "3": [
+              40
+            ],
+            "4": [
+              40
+            ],
+            "5": [
+              40
+            ],
+            "6": [
+              40
+            ],
+            "7": [
+              40
+            ],
+            "8": [
+              40
+            ],
+            "9": [
+              40
+            ],
+            "10": [
+              40
+            ],
+            "11": [
+              40
+            ],
+            "12": [
+              40
+            ],
+            "13": [
+              40
+            ],
+            "14": [
+              40
+            ],
+            "15": [
+              40
+            ]
+          }
+        },
+        "151506": {
+          "name": "攻击",
+          "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+          "energyGain": 0,
+          "levels": {
+            "1": []
+          }
+        },
+        "151507": {
+          "name": "游梦序曲",
+          "description": "使用秘技后，使下一次战斗开始时自动触发1次战技，此次触发不消耗战技点。",
+          "energyGain": 0,
+          "levels": {
+            "1": [
+              20
+            ]
+          }
+        },
+        "151508": {
+          "name": "高歌，倾落华彩",
+          "description": "对敌方全体造成等同于耀嘉音<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的量子属性伤害。",
+          "energyGain": 30,
+          "levels": {
+            "1": [
+              0.8
+            ],
+            "2": [
+              0.96
+            ],
+            "3": [
+              1.12
+            ],
+            "4": [
+              1.28
+            ],
+            "5": [
+              1.44
+            ],
+            "6": [
+              1.6
+            ],
+            "7": [
+              1.76
+            ],
+            "8": [
+              1.92
+            ],
+            "9": [
+              2.08
+            ],
+            "10": [
+              2.24
+            ]
+          }
+        },
+        "151510": {
+          "name": "高歌，倾落华彩",
+          "description": null,
+          "energyGain": 30,
+          "levels": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": [],
+            "7": [],
+            "8": [],
+            "9": [],
+            "10": []
+          }
+        },
+        "151512": {
+          "name": "共舞，跃动轻音",
+          "description": "对指定敌方单体造成等同于耀嘉音<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>攻击力的量子属性伤害，对相邻目标造成等同于耀嘉音<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>攻击力的量子属性伤害。",
+          "energyGain": 10,
+          "levels": {
+            "1": [
+              0.9,
+              0.45
+            ],
+            "2": [
+              1.08,
+              0.54
+            ],
+            "3": [
+              1.26,
+              0.63
+            ],
+            "4": [
+              1.44,
+              0.72
+            ],
+            "5": [
+              1.62,
+              0.81
+            ],
+            "6": [
+              1.8,
+              0.9
+            ],
+            "7": [
+              1.98,
+              0.99
+            ],
+            "8": [
+              2.16,
+              1.08
+            ],
+            "9": [
+              2.34,
+              1.17
+            ],
+            "10": [
+              2.52,
+              1.26
+            ]
+          }
+        }
+      },
+      "traces": {
+        "1515001": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1515002": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1515003": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1515004": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1515007": {
+          "description": null,
+          "parameters": [],
+          "bonuses": []
+        },
+        "1515101": {
+          "description": "暴击率提高<unbreak>#1[i]%</unbreak>。耀嘉音的攻击力大于<unbreak>#2[i]</unbreak>时，每超过<unbreak>#3[i]</unbreak>点攻击力可使自身暴击伤害提高<unbreak>#4[i]%</unbreak>，最多提高<unbreak>#5[i]%</unbreak>。",
+          "parameters": [
+            0.5,
+            2000,
+            200,
+            0.2,
+            2
+          ],
+          "bonuses": []
+        },
+        "1515102": {
+          "description": "施放【高歌，倾落华彩】时额外恢复<unbreak>#1[i]</unbreak>点能量。",
+          "parameters": [
+            10
+          ],
+          "bonuses": []
+        },
+        "1515103": {
+          "description": "我方目标施放普攻时，耀嘉音额外获得<unbreak>#2[i]</unbreak>个【切分音】，拥有【切分音】时，我方全体目标造成的伤害提高<unbreak>#1[i]%</unbreak>。",
+          "parameters": [
+            0.4,
+            1
+          ],
+          "bonuses": []
+        },
+        "1515201": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "QuantumAddedRatio",
+              "value": 0.032,
+              "name": "量子属性伤害提高"
+            }
+          ]
+        },
+        "1515202": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "AttackAddedRatio",
+              "value": 0.04,
+              "name": "攻击力"
+            }
+          ]
+        },
+        "1515203": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "QuantumAddedRatio",
+              "value": 0.032,
+              "name": "量子属性伤害提高"
+            }
+          ]
+        },
+        "1515204": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "SpeedDelta",
+              "value": 2,
+              "name": "速度"
+            }
+          ]
+        },
+        "1515205": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "QuantumAddedRatio",
+              "value": 0.048,
+              "name": "量子属性伤害提高"
+            }
+          ]
+        },
+        "1515206": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "AttackAddedRatio",
+              "value": 0.06,
+              "name": "攻击力"
+            }
+          ]
+        },
+        "1515207": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "QuantumAddedRatio",
+              "value": 0.048,
+              "name": "量子属性伤害提高"
+            }
+          ]
+        },
+        "1515208": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "SpeedDelta",
+              "value": 3,
+              "name": "速度"
+            }
+          ]
+        },
+        "1515209": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "AttackAddedRatio",
+              "value": 0.08,
+              "name": "攻击力"
+            }
+          ]
+        },
+        "1515210": {
+          "description": null,
+          "parameters": [],
+          "bonuses": [
+            {
+              "property_type": "QuantumAddedRatio",
+              "value": 0.064,
+              "name": "量子属性伤害提高"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "lightcones": {
+    "23066": {
+      "name": "雨天请勿排班",
+      "desc": null,
+      "rarity": "CombatPowerLightconeRarity5",
+      "base_type": "Warrior",
+      "refinements": {
+        "name": "摸鱼",
+        "desc": "使装备者的暴击伤害提高<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>，能量恢复效率提高<color=#f29e38ff><unbreak>#5[i]%</unbreak></color>。装备者施放普攻时，获得【零食】，持续 2 回合。持有【零食】时，装备者的攻击力提高<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。装备者战斗开始时或施放终结技时，获得【冰饮】，持续 3 回合。持有【冰饮】时，装备者造成的普攻和终结技伤害无视目标<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>的防御力。同时持有【零食】和【冰饮】时，额外获得【好心情】，造成的普攻和终结技伤害额外无视目标<color=#f29e38ff><unbreak>#4[i]%</unbreak></color>的防御力。",
+        "level": {
+          "1": {
+            "param_list": [
+              0.24,
+              0.2,
+              0.12,
+              0.12,
+              0.12
+            ]
+          },
+          "2": {
+            "param_list": [
+              0.28,
+              0.23,
+              0.14,
+              0.14,
+              0.14
+            ]
+          },
+          "3": {
+            "param_list": [
+              0.32,
+              0.26,
+              0.16,
+              0.16,
+              0.16
+            ]
+          },
+          "4": {
+            "param_list": [
+              0.36,
+              0.29,
+              0.18,
+              0.18,
+              0.18
+            ]
+          },
+          "5": {
+            "param_list": [
+              0.4,
+              0.32,
+              0.2,
+              0.2,
+              0.2
+            ]
+          }
+        }
+      },
+      "stats": [
+        {
+          "equipment_id": 23066,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 5000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111011,
+              "item_num": 8,
+              "rarity": "NotNormal"
+            }
+          ],
+          "player_level_require": 15,
+          "max_level": 20,
+          "base_hp": 43.2,
+          "base_hp_add": 6.48,
+          "base_attack": 26.4,
+          "base_attack_add": 3.96,
+          "base_defence": 24,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 1,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 10000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110111,
+              "item_num": 4,
+              "rarity": "NotNormal"
+            },
+            {
+              "item_id": 111011,
+              "item_num": 12,
+              "rarity": "NotNormal"
+            }
+          ],
+          "world_level_require": 1,
+          "max_level": 30,
+          "base_hp": 95.04,
+          "base_hp_add": 6.48,
+          "base_attack": 58.08,
+          "base_attack_add": 3.96,
+          "base_defence": 52.8,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 2,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 20000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110112,
+              "item_num": 4,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111012,
+              "item_num": 8,
+              "rarity": "Rare"
+            }
+          ],
+          "world_level_require": 2,
+          "max_level": 40,
+          "base_hp": 164.16,
+          "base_hp_add": 6.48,
+          "base_attack": 100.32,
+          "base_attack_add": 3.96,
+          "base_defence": 91.2,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 3,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 50000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110112,
+              "item_num": 8,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111012,
+              "item_num": 12,
+              "rarity": "Rare"
+            }
+          ],
+          "world_level_require": 3,
+          "max_level": 50,
+          "base_hp": 233.28,
+          "base_hp_add": 6.48,
+          "base_attack": 142.56,
+          "base_attack_add": 3.96,
+          "base_defence": 129.6,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 4,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 100000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110113,
+              "item_num": 5,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 111013,
+              "item_num": 6,
+              "rarity": "VeryRare"
+            }
+          ],
+          "world_level_require": 4,
+          "max_level": 60,
+          "base_hp": 302.4,
+          "base_hp_add": 6.48,
+          "base_attack": 184.8,
+          "base_attack_add": 3.96,
+          "base_defence": 168,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 5,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 200000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110113,
+              "item_num": 10,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 111013,
+              "item_num": 8,
+              "rarity": "VeryRare"
+            }
+          ],
+          "world_level_require": 5,
+          "max_level": 70,
+          "base_hp": 371.52,
+          "base_hp_add": 6.48,
+          "base_attack": 227.04,
+          "base_attack_add": 3.96,
+          "base_defence": 206.4,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23066,
+          "promotion": 6,
+          "promotion_cost_list": [],
+          "world_level_require": 5,
+          "max_level": 80,
+          "base_hp": 440.64,
+          "base_hp_add": 6.48,
+          "base_attack": 269.28,
+          "base_attack_add": 3.96,
+          "base_defence": 244.8,
+          "base_defence_add": 3.6
+        }
+      ]
+    },
+    "23067": {
+      "name": "闪亮如她",
+      "desc": null,
+      "rarity": "CombatPowerLightconeRarity5",
+      "base_type": "Shaman",
+      "refinements": {
+        "name": "咏唱",
+        "desc": "使装备者的攻击力提高<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>，装备者施放终结技后，使我方全体行动提前<unbreak>#2[i]%</unbreak>，同时装备者获得【你我的旋律】，使我方全体的暴击伤害提高<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>，持续<unbreak>#4[i]</unbreak>回合。",
+        "level": {
+          "1": {
+            "param_list": [
+              0.36,
+              0.24,
+              0.4,
+              4
+            ]
+          },
+          "2": {
+            "param_list": [
+              0.45,
+              0.24,
+              0.5,
+              4
+            ]
+          },
+          "3": {
+            "param_list": [
+              0.54,
+              0.24,
+              0.6,
+              4
+            ]
+          },
+          "4": {
+            "param_list": [
+              0.63,
+              0.24,
+              0.7,
+              4
+            ]
+          },
+          "5": {
+            "param_list": [
+              0.72,
+              0.24,
+              0.8,
+              4
+            ]
+          }
+        }
+      },
+      "stats": [
+        {
+          "equipment_id": 23067,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 5000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111001,
+              "item_num": 8,
+              "rarity": "NotNormal"
+            }
+          ],
+          "player_level_require": 15,
+          "max_level": 20,
+          "base_hp": 43.2,
+          "base_hp_add": 6.48,
+          "base_attack": 26.4,
+          "base_attack_add": 3.96,
+          "base_defence": 24,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 1,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 10000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110161,
+              "item_num": 4,
+              "rarity": "NotNormal"
+            },
+            {
+              "item_id": 111001,
+              "item_num": 12,
+              "rarity": "NotNormal"
+            }
+          ],
+          "world_level_require": 1,
+          "max_level": 30,
+          "base_hp": 95.04,
+          "base_hp_add": 6.48,
+          "base_attack": 58.08,
+          "base_attack_add": 3.96,
+          "base_defence": 52.8,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 2,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 20000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110162,
+              "item_num": 4,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111002,
+              "item_num": 8,
+              "rarity": "Rare"
+            }
+          ],
+          "world_level_require": 2,
+          "max_level": 40,
+          "base_hp": 164.16,
+          "base_hp_add": 6.48,
+          "base_attack": 100.32,
+          "base_attack_add": 3.96,
+          "base_defence": 91.2,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 3,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 50000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110162,
+              "item_num": 8,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 111002,
+              "item_num": 12,
+              "rarity": "Rare"
+            }
+          ],
+          "world_level_require": 3,
+          "max_level": 50,
+          "base_hp": 233.28,
+          "base_hp_add": 6.48,
+          "base_attack": 142.56,
+          "base_attack_add": 3.96,
+          "base_defence": 129.6,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 4,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 100000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110163,
+              "item_num": 5,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 111003,
+              "item_num": 6,
+              "rarity": "VeryRare"
+            }
+          ],
+          "world_level_require": 4,
+          "max_level": 60,
+          "base_hp": 302.4,
+          "base_hp_add": 6.48,
+          "base_attack": 184.8,
+          "base_attack_add": 3.96,
+          "base_defence": 168,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 5,
+          "promotion_cost_list": [
+            {
+              "item_id": 2,
+              "item_num": 200000,
+              "rarity": "Rare"
+            },
+            {
+              "item_id": 110163,
+              "item_num": 10,
+              "rarity": "VeryRare"
+            },
+            {
+              "item_id": 111003,
+              "item_num": 8,
+              "rarity": "VeryRare"
+            }
+          ],
+          "world_level_require": 5,
+          "max_level": 70,
+          "base_hp": 371.52,
+          "base_hp_add": 6.48,
+          "base_attack": 227.04,
+          "base_attack_add": 3.96,
+          "base_defence": 206.4,
+          "base_defence_add": 3.6
+        },
+        {
+          "equipment_id": 23067,
+          "promotion": 6,
+          "promotion_cost_list": [],
+          "world_level_require": 5,
+          "max_level": 80,
+          "base_hp": 440.64,
+          "base_hp_add": 6.48,
+          "base_attack": 269.28,
+          "base_attack_add": 3.96,
+          "base_defence": 244.8,
+          "base_defence_add": 3.6
+        }
+      ]
+    }
+  }
+}
